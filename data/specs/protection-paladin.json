@@ -9,238 +9,11 @@
       "performance": null,
       "views": {
         "icyveins": {
-          "consumables": [
-            {
-              "category": "FLASK",
-              "is_primary": true,
-              "item_id": 241326
-            },
-            {
-              "category": "POTION",
-              "is_primary": true,
-              "item_id": 241308
-            },
-            {
-              "category": "HEALTH_POTION",
-              "is_primary": true,
-              "item_id": 271883
-            },
-            {
-              "category": "FOOD",
-              "is_primary": true,
-              "item_id": 242274
-            },
-            {
-              "category": "RUNE",
-              "is_primary": true,
-              "item_id": 259085
-            },
-            {
-              "category": "WEAPON_OIL",
-              "is_primary": true,
-              "item_id": 243733
-            }
-          ],
+          "consumables": [],
           "enchants": [],
-          "fetched_at": "2026-08-21",
-          "gear": {
-            "BACK": [
-              {
-                "drop_source": "Blinding Vale",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251190,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "CHEST": [
-              {
-                "drop_source": "Ruby Life Pools with Catalyst",
-                "enchant_id": 243977,
-                "gem_id": null,
-                "item_id": 271468,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "FEET": [
-              {
-                "drop_source": "Crafted by Blacksmithing",
-                "enchant_id": 243983,
-                "gem_id": 240167,
-                "item_id": 237828,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "FINGER1": [
-              {
-                "drop_source": "Voidscar Arena",
-                "enchant_id": 244014,
-                "gem_id": 240890,
-                "item_id": 252258,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "FINGER2": [
-              {
-                "drop_source": "King's Rest",
-                "enchant_id": 244014,
-                "gem_id": 240890,
-                "item_id": 159459,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "HANDS": [
-              {
-                "drop_source": "King's Rest with Catalyst",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271466,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "HEAD": [
-              {
-                "drop_source": "King's Rest with Catalyst",
-                "enchant_id": 243981,
-                "gem_id": null,
-                "item_id": 271465,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "LEGS": [
-              {
-                "drop_source": "Temple of Sethraliss with Catalyst",
-                "enchant_id": 244640,
-                "gem_id": null,
-                "item_id": 271464,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "MAINHAND": [
-              {
-                "drop_source": "Voidscar Arena",
-                "enchant_id": 244029,
-                "gem_id": null,
-                "item_id": 251218,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "NECK": [
-              {
-                "drop_source": "Altar of Fangs",
-                "enchant_id": null,
-                "gem_id": 240983,
-                "item_id": 273781,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "OFFHAND": [
-              {
-                "drop_source": "Den of Nalorakk",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251150,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "SHOULDER": [
-              {
-                "drop_source": "Murder Row with Catalyst",
-                "enchant_id": 244021,
-                "gem_id": null,
-                "item_id": 271463,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "TRINKET1": [
-              {
-                "drop_source": "Blinding Vale",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 250259,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "TRINKET2": [
-              {
-                "drop_source": "Voidscar Arena",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 250245,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "WAIST": [
-              {
-                "drop_source": "King's Rest",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159418,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "WRIST": [
-              {
-                "drop_source": "Crafted by Blacksmithing",
-                "enchant_id": null,
-                "gem_id": 240167,
-                "item_id": 237834,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ]
-          },
-          "gems": [
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240983,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": null
-            },
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240892,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": null
-            }
-          ],
+          "fetched_at": "2026-12-11",
+          "gear": {},
+          "gems": [],
           "notes": {
             "trinkets": "As a Protection Paladin or any tank in general your trinket slots can be a powerful tool to solve an issue defensively. In many scenarios your class toolkit (Defensive cooldowns) will cover these needs entirely and you can lean towards more offensive trinkets which will be ranked below. In the scenarios where you do need that additional defensive layer there will be a \"Defensive\" tier which details trinkets of value for these purposes."
           },
@@ -250,8 +23,8 @@
             {
               "hero_id": 0,
               "hero_specific": false,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZmtZZmZMzMzMWGjxw2MGAAAAAAAAINGmxMzYMbtBgBMwMYbAAgZm2mZWmBAYjNMAGjZYMAALzAmZGwYB",
-              "label": "Raid / Single Target - Templar",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsNDzyYGzMzMz2yYMLzilZMAADAAAAAAaamhZMzwY2aDADMgZw2AAAAgZmltlWmZsYZDDAGzwYAwMDAmZAjF",
+              "label": "Raid / Single Target - Lightsmith",
               "metrics": {},
               "source": "icyveins",
               "url": "https://www.icy-veins.com/wow/protection-paladin-pve-tank-spec-builds-talents",
@@ -260,8 +33,8 @@
             {
               "hero_id": 0,
               "hero_specific": false,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZW2GjZZWmlZMAAAAAAAAQTzMMjZGGzWbAYgBMD2GAAYmptZmlZAA2ssgBAjZYMAALzAmZGwYB",
-              "label": "AoE / Mythic+ - Templar (Weekly Keys)",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsMLjZMzMzMLbjxsMmlZMAADAAAAAAaamhZMzwY2aDADMgZw2AAAAgZmltlWmZsYZBDAGzwYAwMDAmZAjF",
+              "label": "AoE / Mythic+ - Lightsmith (Weekly Keys)",
               "metrics": {},
               "source": "icyveins",
               "url": "https://www.icy-veins.com/wow/protection-paladin-pve-tank-spec-builds-talents",
@@ -270,8 +43,8 @@
             {
               "hero_id": 0,
               "hero_specific": false,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsMLjZMzMzMLbjxsMmlZMAAAAAAAAQTzMMjZGGzWbAYgBMD2GAAYmptZmlZAA2ssgBAjZYMAALzAmZGwYB",
-              "label": "AoE / Mythic+ - Templar (High Keys)",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsNLjZMzMzMLLjxYWmlZMAAAAAAAAQTzMMjZGGzWbAYgBMD2GAAYmptZmlZAA2ssgBAjZYMAALzAmZGwYB",
+              "label": "AoE / Mythic+ - Lightsmith (High Keys)",
               "metrics": {},
               "source": "icyveins",
               "url": "https://www.icy-veins.com/wow/protection-paladin-pve-tank-spec-builds-talents",
@@ -294,123 +67,114 @@
           "consumables": [],
           "enchants": [
             {
+              "item_id": 273072,
+              "slot": "MAINHAND",
+              "usage_pct": 48.4
+            },
+            {
               "item_id": 244029,
               "slot": "MAINHAND",
-              "usage_pct": 71.8
+              "usage_pct": 44.4
             },
             {
               "item_id": 243973,
               "slot": "MAINHAND",
-              "usage_pct": 23.0
-            },
-            {
-              "item_id": 243971,
-              "slot": "MAINHAND",
-              "usage_pct": 3.1
+              "usage_pct": 4.4
             },
             {
               "item_id": 243951,
               "slot": "HEAD",
-              "usage_pct": 67.9
+              "usage_pct": 80.8
             },
             {
               "item_id": 244007,
               "slot": "HEAD",
-              "usage_pct": 12.0
+              "usage_pct": 16.8
             },
             {
               "item_id": 243981,
               "slot": "HEAD",
-              "usage_pct": 9.2
+              "usage_pct": 1.3
             },
             {
               "item_id": 244021,
               "slot": "SHOULDER",
-              "usage_pct": 68.1
+              "usage_pct": 79.9
             },
             {
               "item_id": 243991,
               "slot": "SHOULDER",
-              "usage_pct": 16.6
+              "usage_pct": 16.1
             },
             {
               "item_id": 243963,
               "slot": "SHOULDER",
-              "usage_pct": 9.9
+              "usage_pct": 2.0
             },
             {
               "item_id": 243977,
               "slot": "CHEST",
-              "usage_pct": 84.9
+              "usage_pct": 85.1
             },
             {
               "item_id": 243947,
               "slot": "CHEST",
-              "usage_pct": 13.8
+              "usage_pct": 14.5
             },
             {
-              "item_id": 244003,
+              "item_id": 243976,
               "slot": "CHEST",
-              "usage_pct": 1.2
+              "usage_pct": 0.3
             },
             {
               "item_id": 244641,
               "slot": "LEGS",
-              "usage_pct": 88.5
+              "usage_pct": 95.0
             },
             {
               "item_id": 244643,
               "slot": "LEGS",
-              "usage_pct": 6.8
+              "usage_pct": 4.4
             },
             {
-              "item_id": 240155,
+              "item_id": 240133,
               "slot": "LEGS",
-              "usage_pct": 1.9
+              "usage_pct": 0.5
             },
             {
               "item_id": 243983,
               "slot": "FEET",
-              "usage_pct": 61.1
+              "usage_pct": 77.4
             },
             {
               "item_id": 243953,
               "slot": "FEET",
-              "usage_pct": 21.2
+              "usage_pct": 16.0
             },
             {
               "item_id": 244009,
               "slot": "FEET",
-              "usage_pct": 17.5
+              "usage_pct": 6.6
             },
             {
               "item_id": 243957,
               "slot": "FINGER1",
-              "usage_pct": 45.3
+              "usage_pct": 67.5
             },
             {
               "item_id": 244015,
               "slot": "FINGER1",
-              "usage_pct": 29.2
+              "usage_pct": 9.8
             },
             {
-              "item_id": 243987,
+              "item_id": 244017,
               "slot": "FINGER1",
-              "usage_pct": 11.5
+              "usage_pct": 9.1
             }
           ],
-          "fetched_at": "2026-08-21",
+          "fetched_at": "2026-12-11",
           "gear": {
             "BACK": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 193763,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 21.5
-              },
               {
                 "drop_source": null,
                 "enchant_id": null,
@@ -418,34 +182,43 @@
                 "item_id": 239656,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 13.0
+                "usage_pct": 34.9
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251132,
+                "item_id": 271460,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 12.8
+                "usage_pct": 26.2
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251190,
+                "item_id": 268253,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 11.0
+                "usage_pct": 25.7
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 159288,
+                "item_id": 272230,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 5.9
+                "usage_pct": 3.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 193763,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 3.0
               },
               {
                 "drop_source": null,
@@ -454,448 +227,13 @@
                 "item_id": 272225,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 4.8
+                "usage_pct": 2.3
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 272227,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272226,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.1
-              }
-            ],
-            "CHEST": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249964,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 44.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271468,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 18.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251193,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273787,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 193753,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 239036,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251151,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272255,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 2.6
-              }
-            ],
-            "FEET": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 193728,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 19.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273777,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.8
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159412,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 14.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249963,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 12.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 237828,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272256,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277770,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249381,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.2
-              }
-            ],
-            "FINGER1": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 268290,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 26.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273792,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 19.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251217,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 17.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 49812,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 16.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251136,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 14.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159459,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 252258,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 12.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 158366,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 10.5
-              }
-            ],
-            "HANDS": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249962,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 37.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271466,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251214,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 11.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251221,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159413,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 151332,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272257,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251197,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.5
-              }
-            ],
-            "HEAD": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249961,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 55.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271465,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.8
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251126,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251229,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 239050,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272258,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277768,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 49819,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 1.2
-              }
-            ],
-            "LEGS": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249960,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 55.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271464,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273776,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251182,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159435,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272259,
+                "item_id": 268248,
                 "note": null,
                 "source_hint": null,
                 "usage_pct": 2.1
@@ -904,359 +242,74 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 277767,
+                "item_id": 251190,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 1.8
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 268224,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 1.2
+                "usage_pct": 1.4
               }
             ],
-            "MAINHAND": [
+            "CHEST": [
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 237839,
+                "item_id": 271468,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 33.0
+                "usage_pct": 96.0
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251218,
+                "item_id": 268222,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 14.0
+                "usage_pct": 2.5
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 158373,
+                "item_id": 237829,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 7.8
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251195,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 258525,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272283,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251088,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 268208,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.0
+                "usage_pct": 1.5
               }
             ],
-            "NECK": [
+            "FEET": [
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 273781,
+                "item_id": 237828,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 22.0
+                "usage_pct": 37.6
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251173,
+                "item_id": 271467,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 16.4
+                "usage_pct": 25.5
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 268291,
+                "item_id": 268245,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 15.4
+                "usage_pct": 20.8
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 50228,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251234,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 11.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251142,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272229,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 2.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251096,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 2.3
-              }
-            ],
-            "OFFHAND": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 237831,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 40.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 193754,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159664,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249275,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251196,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251150,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 258531,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251202,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.3
-              }
-            ],
-            "SHOULDER": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249959,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 52.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271463,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 16.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251138,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 239037,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 239051,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272260,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277766,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 2.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249313,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 0.8
-              }
-            ],
-            "TRINKET1": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249343,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 21.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273796,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 250228,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 14.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249342,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 252420,
+                "item_id": 272256,
                 "note": null,
                 "source_hint": null,
                 "usage_pct": 10.2
@@ -1265,7 +318,318 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 250229,
+                "item_id": 159412,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 273777,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268260,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 244774,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.9
+              }
+            ],
+            "FINGER1": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 281029,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 72.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268252,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 31.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 240949,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 29.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 273792,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 20.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268266,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 10.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272148,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 9.5
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251148,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 8.2
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272147,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 6.4
+              }
+            ],
+            "HANDS": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271466,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 63.9
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237836,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 28.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268220,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 4.2
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251214,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272257,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251197,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.4
+              }
+            ],
+            "HEAD": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271465,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 96.2
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 281239,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 3.7
+              }
+            ],
+            "LEGS": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271464,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 97.0
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271878,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 3.0
+              }
+            ],
+            "MAINHAND": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268209,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 50.9
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268202,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 46.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237839,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237850,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272283,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.4
+              }
+            ],
+            "NECK": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268265,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 98.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 273781,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268250,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.4
+              }
+            ],
+            "OFFHAND": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268196,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 46.7
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272276,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 23.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237831,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 12.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268262,
                 "note": null,
                 "source_hint": null,
                 "usage_pct": 9.3
@@ -1274,19 +638,167 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 193762,
+                "item_id": 251196,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 9.2
+                "usage_pct": 3.9
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 268292,
+                "item_id": 251150,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 9.0
+                "usage_pct": 2.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 159664,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.0
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 193754,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.3
+              }
+            ],
+            "SHOULDER": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271463,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 87.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237835,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 7.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268226,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251138,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 239037,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.9
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271444,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.4
+              }
+            ],
+            "TRINKET1": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 281215,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 81.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270175,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 59.9
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270173,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 40.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270165,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 8.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270164,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270160,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270171,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.5
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 280617,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.9
               }
             ],
             "WAIST": [
@@ -1294,64 +806,37 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 268289,
+                "item_id": 268259,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 25.2
+                "usage_pct": 40.9
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251144,
+                "item_id": 271462,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 14.6
+                "usage_pct": 23.7
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 159442,
+                "item_id": 237830,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 10.8
+                "usage_pct": 17.0
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 49808,
+                "item_id": 268244,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 10.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159418,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277765,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249958,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.7
+                "usage_pct": 9.5
               },
               {
                 "drop_source": null,
@@ -1360,7 +845,34 @@
                 "item_id": 272261,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 4.1
+                "usage_pct": 4.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271445,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 159418,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.9
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251144,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.5
               }
             ],
             "WRIST": [
@@ -1371,61 +883,16 @@
                 "item_id": 237834,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 25.8
+                "usage_pct": 79.6
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251133,
+                "item_id": 271461,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 19.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159409,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159425,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249957,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277764,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 151328,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.1
+                "usage_pct": 6.8
               },
               {
                 "drop_source": null,
@@ -1434,7 +901,43 @@
                 "item_id": 272262,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 4.1
+                "usage_pct": 4.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251133,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 3.7
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268239,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 159409,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 159425,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.6
               }
             ]
           },
@@ -1443,19 +946,19 @@
               "drop_source": null,
               "enchant_id": null,
               "gem_id": null,
-              "item_id": 240906,
+              "item_id": 240890,
               "note": null,
               "source_hint": null,
-              "usage_pct": 23.3
+              "usage_pct": 18.9
             },
             {
               "drop_source": null,
               "enchant_id": null,
               "gem_id": null,
-              "item_id": 240890,
+              "item_id": 240906,
               "note": null,
               "source_hint": null,
-              "usage_pct": 18.8
+              "usage_pct": 16.9
             },
             {
               "drop_source": null,
@@ -1464,52 +967,16 @@
               "item_id": 240983,
               "note": null,
               "source_hint": null,
-              "usage_pct": 18.1
+              "usage_pct": 13.2
             },
             {
               "drop_source": null,
               "enchant_id": null,
               "gem_id": null,
-              "item_id": 240908,
+              "item_id": 240914,
               "note": null,
               "source_hint": null,
-              "usage_pct": 8.3
-            },
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240894,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": 6.4
-            },
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240898,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": 4.4
-            },
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240892,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": 3.2
-            },
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240900,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": 2.7
+              "usage_pct": 9.0
             },
             {
               "drop_source": null,
@@ -1518,142 +985,208 @@
               "item_id": 240910,
               "note": null,
               "source_hint": null,
-              "usage_pct": 2.6
+              "usage_pct": 8.6
+            },
+            {
+              "drop_source": null,
+              "enchant_id": null,
+              "gem_id": null,
+              "item_id": 240892,
+              "note": null,
+              "source_hint": null,
+              "usage_pct": 8.2
+            },
+            {
+              "drop_source": null,
+              "enchant_id": null,
+              "gem_id": null,
+              "item_id": 240894,
+              "note": null,
+              "source_hint": null,
+              "usage_pct": 6.6
+            },
+            {
+              "drop_source": null,
+              "enchant_id": null,
+              "gem_id": null,
+              "item_id": 240916,
+              "note": null,
+              "source_hint": null,
+              "usage_pct": 4.8
+            },
+            {
+              "drop_source": null,
+              "enchant_id": null,
+              "gem_id": null,
+              "item_id": 240900,
+              "note": null,
+              "source_hint": null,
+              "usage_pct": 3.2
             }
           ],
           "notes": {},
           "source": "mythicstats",
           "stat_priority": [
             {
-              "rating": 969,
-              "share": 27.6,
+              "rating": 1059,
+              "share": 29.7,
               "stat": "HASTE",
               "weight": 1.0
             },
             {
-              "rating": 778,
-              "share": 25.6,
+              "rating": 1040,
+              "share": 31.2,
               "stat": "CRIT",
-              "weight": 0.803
+              "weight": 0.982
             },
             {
-              "rating": 565,
-              "share": 23.8,
+              "rating": 779,
+              "share": 28.4,
               "stat": "MASTERY",
-              "weight": 0.583
+              "weight": 0.736
             },
             {
-              "rating": 243,
-              "share": 4.0,
+              "rating": 224,
+              "share": 3.5,
               "stat": "VERSATILITY",
-              "weight": 0.251
+              "weight": 0.212
             }
           ],
           "talent_builds": [
             {
               "hero_id": 49,
               "hero_specific": true,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZeAzyYGzYmZWWGjZZWmlZMAADAAAAAAaamhZMzwY2aDADMgZw2AAAAgZmttlWmZsYZBDAYGGDAmZAYmZAjF",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZW2GjZZWmlZMAADAAAAAAaamZZmxMDjHYrNAMwAmBbAAAAwMzy2SLzMWsswMAgZ2wAgZGAMzAGL",
               "label": "Lightsmith #1",
               "metrics": {
-                "Avg dps": "104K",
-                "Avg key": "+12.2",
-                "Max dps": "130K",
-                "Max key": "+13"
+                "Avg dps": "254K",
+                "Avg key": "+21.8",
+                "Max dps": "348K",
+                "Max key": "+23"
               },
               "source": "mythicstats",
               "url": "https://mythicstats.com/spec/protection-paladin",
-              "usage_pct": 9.0
+              "usage_pct": 2.8
             },
             {
               "hero_id": 49,
               "hero_specific": true,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZW2GjZZWmlZMAADAAAAAAaamZZmxMDDbtBgBGwMYDAAAAmZW2WaZmxilFmBwgZ2wAgZGAMzAGL",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZWWGjZZWmlZMAADAAAAAAaamZZmxMDjHYrNAMwAGYDAAAAmZW2WaZmxilFmBwgZ2wAgZGAMzAGL",
               "label": "Lightsmith #2",
               "metrics": {
-                "Avg dps": "102K",
-                "Avg key": "+12.4",
-                "Max dps": "114K",
-                "Max key": "+14"
+                "Avg dps": "217K",
+                "Avg key": "+21.3",
+                "Max dps": "266K",
+                "Max key": "+23"
               },
               "source": "mythicstats",
               "url": "https://mythicstats.com/spec/protection-paladin",
-              "usage_pct": 6.6
+              "usage_pct": 2.3
             },
             {
               "hero_id": 49,
               "hero_specific": true,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsNLjZMzMzMLbjxYWmlZMAADAAAAAAaamZZmxMY8AbtBgBGwMYDAAAAmZW2WaZmxitFMAGMzmxAgZGAMzAGL",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZWWGjZZWmlZMAADAAAAAAaamZZmxMDjZrNAMwAGYDAAAAmZWWWaZmxilFMAGMDjBAzMAYmBMWA",
               "label": "Lightsmith #3",
               "metrics": {
-                "Avg dps": "124K",
-                "Avg key": "+12.6",
-                "Max dps": "139K",
-                "Max key": "+14"
-              },
-              "source": "mythicstats",
-              "url": "https://mythicstats.com/spec/protection-paladin",
-              "usage_pct": 3.8
-            },
-            {
-              "hero_id": 49,
-              "hero_specific": true,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsNLjZMzMzMLbjxYWmlZMAADAAAAAAaamZZmxMzY8AbtBgBGwMYDAAAAmZW2WaZmxitFMAgZMjBAzMAYGgxC",
-              "label": "Lightsmith #4",
-              "metrics": {
-                "Avg dps": "117K",
-                "Avg key": "+12.5",
-                "Max dps": "130K",
-                "Max key": "+14"
-              },
-              "source": "mythicstats",
-              "url": "https://mythicstats.com/spec/protection-paladin",
-              "usage_pct": 3.0
-            },
-            {
-              "hero_id": 49,
-              "hero_specific": true,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsNLjZMzMzMLbjxYWmlZMAADAAAAAAaamZZmxMYMbtBgBGwMYDAAAAmZW2WaZmxitFMAgZ2MGAMzAgZGwYB",
-              "label": "Lightsmith #5",
-              "metrics": {
-                "Avg dps": "118K",
-                "Avg key": "+12.3",
-                "Max dps": "128K",
-                "Max key": "+14"
-              },
-              "source": "mythicstats",
-              "url": "https://mythicstats.com/spec/protection-paladin",
-              "usage_pct": 3.0
-            },
-            {
-              "hero_id": 49,
-              "hero_specific": true,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsNLjZMzMzMLbjxYWmlZMAADAAAAAAaamZZmxMDDbtBgBGwMYDAAAAmZW2WaZmxitFMAGMzmxAgZGAMzAGL",
-              "label": "Lightsmith #6",
-              "metrics": {
-                "Avg dps": "125K",
-                "Avg key": "+13.2",
-                "Max dps": "151K",
-                "Max key": "+15"
-              },
-              "source": "mythicstats",
-              "url": "https://mythicstats.com/spec/protection-paladin",
-              "usage_pct": 2.9
-            },
-            {
-              "hero_id": 49,
-              "hero_specific": true,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZW2GjZZWmlZMAADAAAAAAaamZZmxMYYrNAMwAmBbAAAAwMzy2SLzMWsswMAGMzmxAgZGAMzAGL",
-              "label": "Lightsmith #7",
-              "metrics": {
-                "Avg dps": "110K",
-                "Avg key": "+12.7",
-                "Max dps": "113K",
-                "Max key": "+14"
+                "Avg dps": "217K",
+                "Avg key": "+21.1",
+                "Max dps": "239K",
+                "Max key": "+22"
               },
               "source": "mythicstats",
               "url": "https://mythicstats.com/spec/protection-paladin",
               "usage_pct": 2.1
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZW2GjZZWmlZMAADAAAAAAaamZZmxMDjZrNAMwAGYDAAAAmZWWWaZmxilFMAGMDjBAzMAYmBMWA",
+              "label": "Lightsmith #4",
+              "metrics": {
+                "Avg dps": "264K",
+                "Avg key": "+21.0",
+                "Max dps": "278K",
+                "Max key": "+21"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/spec/protection-paladin",
+              "usage_pct": 1.9
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZWWGjZZWmlZMAADAAAAAAaamZZmxMDDbtBgBGwMYDAAAAmZW2WaZmxilFMAGMzmxAgZGAMzAGL",
+              "label": "Lightsmith #5",
+              "metrics": {
+                "Avg dps": "268K",
+                "Avg key": "+22.2",
+                "Max dps": "291K",
+                "Max key": "+23"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/spec/protection-paladin",
+              "usage_pct": 1.6
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZWWGjZZWmlZMAADAAAAAAaamZZmxMzYYrNAMwAGYDAAAAmZW2WaZmxilFmBwgZ2wAgZGAMzAGL",
+              "label": "Lightsmith #6",
+              "metrics": {
+                "Avg dps": "244K",
+                "Avg key": "+21.2",
+                "Max dps": "256K",
+                "Max key": "+23"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/spec/protection-paladin",
+              "usage_pct": 1.6
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZWWGjZZWmlZMAADAAAAAAaamZZmxMDDbtBgBGwMYDAAAAmZW2WaZmxilFmBwgZ2wAgZGAMzAGL",
+              "label": "Lightsmith #7",
+              "metrics": {
+                "Avg dps": "247K",
+                "Avg key": "+21.2",
+                "Max dps": "264K",
+                "Max key": "+22"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/spec/protection-paladin",
+              "usage_pct": 1.6
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzMzMzMWWGjZZMLzYAAGAAAAAA00MzyMjZmx4B2aDADAMwGAAAAMzsss0yMjFLLMDAGzshBAzMAYmBMWA",
+              "label": "Lightsmith #8",
+              "metrics": {
+                "Avg dps": "239K",
+                "Avg key": "+21.5",
+                "Max dps": "266K",
+                "Max key": "+22"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/spec/protection-paladin",
+              "usage_pct": 1.4
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZW2GjZZWmlZMAADAAAAAAaamZZmxMzYYrNAMwAGYDAAAAmZW2WaZmxilFmBwgZ2wAgZGAMzAGL",
+              "label": "Lightsmith #9",
+              "metrics": {
+                "Avg dps": "207K",
+                "Avg key": "+21.5",
+                "Max dps": "235K",
+                "Max key": "+22"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/spec/protection-paladin",
+              "usage_pct": 1.4
             }
           ],
           "url": "https://mythicstats.com/spec/protection-paladin"
@@ -1697,7 +1230,7 @@
             }
           ],
           "enchants": [],
-          "fetched_at": "2026-08-21",
+          "fetched_at": "2026-12-11",
           "gear": {},
           "gems": [],
           "notes": {},
@@ -1709,244 +1242,17 @@
       }
     },
     {
-      "content": "mplus",
-      "hero_id": 48,
-      "hero_name": "Templar",
+      "content": "raid",
+      "hero_id": 49,
+      "hero_name": "Lightsmith",
       "performance": null,
       "views": {
         "icyveins": {
-          "consumables": [
-            {
-              "category": "FLASK",
-              "is_primary": true,
-              "item_id": 241326
-            },
-            {
-              "category": "POTION",
-              "is_primary": true,
-              "item_id": 241308
-            },
-            {
-              "category": "HEALTH_POTION",
-              "is_primary": true,
-              "item_id": 271883
-            },
-            {
-              "category": "FOOD",
-              "is_primary": true,
-              "item_id": 242274
-            },
-            {
-              "category": "RUNE",
-              "is_primary": true,
-              "item_id": 259085
-            },
-            {
-              "category": "WEAPON_OIL",
-              "is_primary": true,
-              "item_id": 243733
-            }
-          ],
+          "consumables": [],
           "enchants": [],
-          "fetched_at": "2026-08-21",
-          "gear": {
-            "BACK": [
-              {
-                "drop_source": "Blinding Vale",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251190,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "CHEST": [
-              {
-                "drop_source": "Ruby Life Pools with Catalyst",
-                "enchant_id": 243977,
-                "gem_id": null,
-                "item_id": 271468,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "FEET": [
-              {
-                "drop_source": "Crafted by Blacksmithing",
-                "enchant_id": 243983,
-                "gem_id": 240167,
-                "item_id": 237828,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "FINGER1": [
-              {
-                "drop_source": "Voidscar Arena",
-                "enchant_id": 244014,
-                "gem_id": 240890,
-                "item_id": 252258,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "FINGER2": [
-              {
-                "drop_source": "King's Rest",
-                "enchant_id": 244014,
-                "gem_id": 240890,
-                "item_id": 159459,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "HANDS": [
-              {
-                "drop_source": "King's Rest with Catalyst",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271466,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "HEAD": [
-              {
-                "drop_source": "King's Rest with Catalyst",
-                "enchant_id": 243981,
-                "gem_id": null,
-                "item_id": 271465,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "LEGS": [
-              {
-                "drop_source": "Temple of Sethraliss with Catalyst",
-                "enchant_id": 244640,
-                "gem_id": null,
-                "item_id": 271464,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "MAINHAND": [
-              {
-                "drop_source": "Voidscar Arena",
-                "enchant_id": 244029,
-                "gem_id": null,
-                "item_id": 251218,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "NECK": [
-              {
-                "drop_source": "Altar of Fangs",
-                "enchant_id": null,
-                "gem_id": 240983,
-                "item_id": 273781,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "OFFHAND": [
-              {
-                "drop_source": "Den of Nalorakk",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251150,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "SHOULDER": [
-              {
-                "drop_source": "Murder Row with Catalyst",
-                "enchant_id": 244021,
-                "gem_id": null,
-                "item_id": 271463,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "TRINKET1": [
-              {
-                "drop_source": "Blinding Vale",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 250259,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "TRINKET2": [
-              {
-                "drop_source": "Voidscar Arena",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 250245,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "WAIST": [
-              {
-                "drop_source": "King's Rest",
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159418,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ],
-            "WRIST": [
-              {
-                "drop_source": "Crafted by Blacksmithing",
-                "enchant_id": null,
-                "gem_id": 240167,
-                "item_id": 237834,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": null
-              }
-            ]
-          },
-          "gems": [
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240983,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": null
-            },
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240892,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": null
-            }
-          ],
+          "fetched_at": "2026-12-11",
+          "gear": {},
+          "gems": [],
           "notes": {
             "trinkets": "As a Protection Paladin or any tank in general your trinket slots can be a powerful tool to solve an issue defensively. In many scenarios your class toolkit (Defensive cooldowns) will cover these needs entirely and you can lean towards more offensive trinkets which will be ranked below. In the scenarios where you do need that additional defensive layer there will be a \"Defensive\" tier which details trinkets of value for these purposes."
           },
@@ -1956,8 +1262,8 @@
             {
               "hero_id": 0,
               "hero_specific": false,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZmtZZmZMzMzMWGjxw2MGAAAAAAAAINGmxMzYMbtBgBMwMYbAAgZm2mZWmBAYjNMAGjZYMAALzAmZGwYB",
-              "label": "Raid / Single Target - Templar",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsNDzyYGzMzMz2yYMLzilZMAADAAAAAAaamhZMzwY2aDADMgZw2AAAAgZmltlWmZsYZDDAGzwYAwMDAmZAjF",
+              "label": "Raid / Single Target - Lightsmith",
               "metrics": {},
               "source": "icyveins",
               "url": "https://www.icy-veins.com/wow/protection-paladin-pve-tank-spec-builds-talents",
@@ -1966,8 +1272,8 @@
             {
               "hero_id": 0,
               "hero_specific": false,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZYWGzYmZmZW2GjZZWmlZMAAAAAAAAQTzMMjZGGzWbAYgBMD2GAAYmptZmlZAA2ssgBAjZYMAALzAmZGwYB",
-              "label": "AoE / Mythic+ - Templar (Weekly Keys)",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsMLjZMzMzMLbjxsMmlZMAADAAAAAAaamhZMzwY2aDADMgZw2AAAAgZmltlWmZsYZBDAGzwYAwMDAmZAjF",
+              "label": "AoE / Mythic+ - Lightsmith (Weekly Keys)",
               "metrics": {},
               "source": "icyveins",
               "url": "https://www.icy-veins.com/wow/protection-paladin-pve-tank-spec-builds-talents",
@@ -1976,8 +1282,8 @@
             {
               "hero_id": 0,
               "hero_specific": false,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsMLjZMzMzMLbjxsMmlZMAAAAAAAAQTzMMjZGGzWbAYgBMD2GAAYmptZmlZAA2ssgBAjZYMAALzAmZGwYB",
-              "label": "AoE / Mythic+ - Templar (High Keys)",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZsNLjZMzMzMLLjxYWmlZMAAAAAAAAQTzMMjZGGzWbAYgBMD2GAAYmptZmlZAA2ssgBAjZYMAALzAmZGwYB",
+              "label": "AoE / Mythic+ - Lightsmith (High Keys)",
               "metrics": {},
               "source": "icyveins",
               "url": "https://www.icy-veins.com/wow/protection-paladin-pve-tank-spec-builds-talents",
@@ -2000,122 +1306,126 @@
           "consumables": [],
           "enchants": [
             {
+              "item_id": 273072,
+              "slot": "MAINHAND",
+              "usage_pct": 47.5
+            },
+            {
               "item_id": 244029,
               "slot": "MAINHAND",
-              "usage_pct": 71.8
+              "usage_pct": 37.5
             },
             {
               "item_id": 243973,
               "slot": "MAINHAND",
-              "usage_pct": 23.0
-            },
-            {
-              "item_id": 243971,
-              "slot": "MAINHAND",
-              "usage_pct": 3.1
+              "usage_pct": 13.8
             },
             {
               "item_id": 243951,
               "slot": "HEAD",
-              "usage_pct": 67.9
-            },
-            {
-              "item_id": 244007,
-              "slot": "HEAD",
-              "usage_pct": 12.0
+              "usage_pct": 48.9
             },
             {
               "item_id": 243981,
               "slot": "HEAD",
-              "usage_pct": 9.2
+              "usage_pct": 35.8
+            },
+            {
+              "item_id": 244007,
+              "slot": "HEAD",
+              "usage_pct": 14.9
             },
             {
               "item_id": 244021,
               "slot": "SHOULDER",
-              "usage_pct": 68.1
-            },
-            {
-              "item_id": 243991,
-              "slot": "SHOULDER",
-              "usage_pct": 16.6
+              "usage_pct": 49.4
             },
             {
               "item_id": 243963,
               "slot": "SHOULDER",
-              "usage_pct": 9.9
+              "usage_pct": 32.2
+            },
+            {
+              "item_id": 243991,
+              "slot": "SHOULDER",
+              "usage_pct": 16.8
             },
             {
               "item_id": 243977,
               "slot": "CHEST",
-              "usage_pct": 84.9
+              "usage_pct": 97.1
             },
             {
               "item_id": 243947,
               "slot": "CHEST",
-              "usage_pct": 13.8
-            },
-            {
-              "item_id": 244003,
-              "slot": "CHEST",
-              "usage_pct": 1.2
+              "usage_pct": 2.9
             },
             {
               "item_id": 244641,
               "slot": "LEGS",
-              "usage_pct": 88.5
+              "usage_pct": 94.7
             },
             {
               "item_id": 244643,
               "slot": "LEGS",
-              "usage_pct": 6.8
+              "usage_pct": 3.8
             },
             {
-              "item_id": 240155,
+              "item_id": 240133,
               "slot": "LEGS",
-              "usage_pct": 1.9
+              "usage_pct": 1.1
             },
             {
               "item_id": 243983,
               "slot": "FEET",
-              "usage_pct": 61.1
-            },
-            {
-              "item_id": 243953,
-              "slot": "FEET",
-              "usage_pct": 21.2
+              "usage_pct": 46.7
             },
             {
               "item_id": 244009,
               "slot": "FEET",
-              "usage_pct": 17.5
+              "usage_pct": 38.5
+            },
+            {
+              "item_id": 243953,
+              "slot": "FEET",
+              "usage_pct": 14.8
             },
             {
               "item_id": 243957,
               "slot": "FINGER1",
-              "usage_pct": 45.3
+              "usage_pct": 72.7
             },
             {
               "item_id": 244015,
               "slot": "FINGER1",
-              "usage_pct": 29.2
+              "usage_pct": 20.6
             },
             {
               "item_id": 243987,
               "slot": "FINGER1",
-              "usage_pct": 11.5
+              "usage_pct": 3.6
             }
           ],
-          "fetched_at": "2026-08-21",
+          "fetched_at": "2026-12-11",
           "gear": {
             "BACK": [
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 193763,
+                "item_id": 268253,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 21.5
+                "usage_pct": 60.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271460,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 23.7
               },
               {
                 "drop_source": null,
@@ -2124,484 +1434,13 @@
                 "item_id": 239656,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 13.0
+                "usage_pct": 11.7
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251132,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 12.8
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251190,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 11.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159288,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272225,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.8
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272227,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272226,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.1
-              }
-            ],
-            "CHEST": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249964,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 44.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271468,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 18.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251193,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273787,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 193753,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 239036,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251151,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272255,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 2.6
-              }
-            ],
-            "FEET": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 193728,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 19.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273777,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.8
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159412,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 14.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249963,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 12.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 237828,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272256,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277770,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249381,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.2
-              }
-            ],
-            "FINGER1": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 268290,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 26.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273792,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 19.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251217,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 17.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 49812,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 16.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251136,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 14.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159459,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 252258,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 12.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 158366,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 10.5
-              }
-            ],
-            "HANDS": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249962,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 37.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271466,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251214,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 11.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251221,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159413,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 151332,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272257,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251197,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.5
-              }
-            ],
-            "HEAD": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249961,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 55.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271465,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.8
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251126,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251229,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 239050,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272258,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277768,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 49819,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 1.2
-              }
-            ],
-            "LEGS": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249960,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 55.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271464,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273776,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251182,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159435,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272259,
+                "item_id": 268248,
                 "note": null,
                 "source_hint": null,
                 "usage_pct": 2.1
@@ -2610,72 +1449,110 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 277767,
+                "item_id": 272225,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 1.8
+                "usage_pct": 0.6
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 268224,
+                "item_id": 272230,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 1.2
+                "usage_pct": 0.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 193763,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251190,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.2
               }
             ],
-            "MAINHAND": [
+            "CHEST": [
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 237839,
+                "item_id": 271468,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 33.0
+                "usage_pct": 92.7
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251218,
+                "item_id": 268222,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 14.0
+                "usage_pct": 6.8
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 158373,
+                "item_id": 237829,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 7.8
+                "usage_pct": 0.3
+              }
+            ],
+            "FEET": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237828,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 60.3
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251195,
+                "item_id": 268245,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 7.5
+                "usage_pct": 16.3
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 258525,
+                "item_id": 271467,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 4.4
+                "usage_pct": 10.3
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 272283,
+                "item_id": 268260,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 6.9
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272256,
                 "note": null,
                 "source_hint": null,
                 "usage_pct": 3.3
@@ -2684,10 +1561,236 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251088,
+                "item_id": 273777,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 3.0
+                "usage_pct": 2.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 244774,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.4
+              }
+            ],
+            "FINGER1": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 281029,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 72.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268252,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 35.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268266,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 34.7
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 240949,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 24.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 273792,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 11.9
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272147,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 4.7
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251513,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 4.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272148,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 3.2
+              }
+            ],
+            "HANDS": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271466,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 81.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237836,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 12.0
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268220,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 4.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272257,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 159413,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251214,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.2
+              }
+            ],
+            "HEAD": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271465,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 93.9
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 281239,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 3.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268229,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 2.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237832,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 239050,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.2
+              }
+            ],
+            "LEGS": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271464,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 90.7
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271878,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 9.3
+              }
+            ],
+            "MAINHAND": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268209,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 92.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268202,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 5.9
               },
               {
                 "drop_source": null,
@@ -2696,7 +1799,16 @@
                 "item_id": 268208,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 3.0
+                "usage_pct": 1.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237839,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.6
               }
             ],
             "NECK": [
@@ -2704,73 +1816,28 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 273781,
+                "item_id": 268265,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 22.0
+                "usage_pct": 96.4
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251173,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 16.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 268291,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 50228,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251234,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 11.4
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251142,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272229,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 2.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251096,
+                "item_id": 268250,
                 "note": null,
                 "source_hint": null,
                 "usage_pct": 2.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 273781,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.8
               }
             ],
             "OFFHAND": [
@@ -2778,247 +1845,25 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
+                "item_id": 268196,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 65.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268262,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 14.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
                 "item_id": 237831,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 40.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 193754,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159664,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 8.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249275,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251196,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.9
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251150,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 258531,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251202,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 3.3
-              }
-            ],
-            "SHOULDER": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249959,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 52.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 271463,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 16.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251138,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 239037,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 239051,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 6.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 272260,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277766,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 2.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249313,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 0.8
-              }
-            ],
-            "TRINKET1": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249343,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 21.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 273796,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 15.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 250228,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 14.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249342,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 13.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 252420,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 10.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 250229,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.3
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 193762,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 268292,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.0
-              }
-            ],
-            "WAIST": [
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 268289,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 25.2
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 251144,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 14.6
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159442,
                 "note": null,
                 "source_hint": null,
                 "usage_pct": 10.8
@@ -3027,16 +1872,54 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 49808,
+                "item_id": 272276,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 10.5
+                "usage_pct": 6.7
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 159418,
+                "item_id": 251196,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 159664,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.7
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251150,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.4
+              }
+            ],
+            "SHOULDER": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271463,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 85.7
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237835,
                 "note": null,
                 "source_hint": null,
                 "usage_pct": 9.3
@@ -3045,19 +1928,140 @@
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 277765,
+                "item_id": 268226,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 7.1
+                "usage_pct": 3.7
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 249958,
+                "item_id": 271444,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 5.7
+                "usage_pct": 0.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 272260,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.6
+              }
+            ],
+            "TRINKET1": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270173,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 95.7
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270175,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 88.4
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 281215,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 9.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270164,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.8
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270165,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 270163,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 250245,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 1.0
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 273796,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.6
+              }
+            ],
+            "WAIST": [
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268259,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 69.6
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 271462,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 16.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 268244,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 8.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 237830,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 5.3
               },
               {
                 "drop_source": null,
@@ -3066,7 +2070,7 @@
                 "item_id": 272261,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 4.1
+                "usage_pct": 0.7
               }
             ],
             "WRIST": [
@@ -3077,61 +2081,25 @@
                 "item_id": 237834,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 25.8
+                "usage_pct": 89.3
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 251133,
+                "item_id": 268239,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 19.4
+                "usage_pct": 3.8
               },
               {
                 "drop_source": null,
                 "enchant_id": null,
                 "gem_id": null,
-                "item_id": 159409,
+                "item_id": 271461,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 13.7
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 159425,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 9.5
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 249957,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 7.1
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 277764,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 5.0
-              },
-              {
-                "drop_source": null,
-                "enchant_id": null,
-                "gem_id": null,
-                "item_id": 151328,
-                "note": null,
-                "source_hint": null,
-                "usage_pct": 4.1
+                "usage_pct": 3.2
               },
               {
                 "drop_source": null,
@@ -3140,7 +2108,25 @@
                 "item_id": 272262,
                 "note": null,
                 "source_hint": null,
-                "usage_pct": 4.1
+                "usage_pct": 3.1
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 159409,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.3
+              },
+              {
+                "drop_source": null,
+                "enchant_id": null,
+                "gem_id": null,
+                "item_id": 251133,
+                "note": null,
+                "source_hint": null,
+                "usage_pct": 0.2
               }
             ]
           },
@@ -3149,19 +2135,19 @@
               "drop_source": null,
               "enchant_id": null,
               "gem_id": null,
-              "item_id": 240906,
+              "item_id": 240890,
               "note": null,
               "source_hint": null,
-              "usage_pct": 23.3
+              "usage_pct": 31.5
             },
             {
               "drop_source": null,
               "enchant_id": null,
               "gem_id": null,
-              "item_id": 240890,
+              "item_id": 240906,
               "note": null,
               "source_hint": null,
-              "usage_pct": 18.8
+              "usage_pct": 19.4
             },
             {
               "drop_source": null,
@@ -3170,16 +2156,7 @@
               "item_id": 240983,
               "note": null,
               "source_hint": null,
-              "usage_pct": 18.1
-            },
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240908,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": 8.3
+              "usage_pct": 15.2
             },
             {
               "drop_source": null,
@@ -3188,16 +2165,7 @@
               "item_id": 240894,
               "note": null,
               "source_hint": null,
-              "usage_pct": 6.4
-            },
-            {
-              "drop_source": null,
-              "enchant_id": null,
-              "gem_id": null,
-              "item_id": 240898,
-              "note": null,
-              "source_hint": null,
-              "usage_pct": 4.4
+              "usage_pct": 13.9
             },
             {
               "drop_source": null,
@@ -3206,16 +2174,16 @@
               "item_id": 240892,
               "note": null,
               "source_hint": null,
-              "usage_pct": 3.2
+              "usage_pct": 6.2
             },
             {
               "drop_source": null,
               "enchant_id": null,
               "gem_id": null,
-              "item_id": 240900,
+              "item_id": 240916,
               "note": null,
               "source_hint": null,
-              "usage_pct": 2.7
+              "usage_pct": 3.6
             },
             {
               "drop_source": null,
@@ -3224,55 +2192,136 @@
               "item_id": 240910,
               "note": null,
               "source_hint": null,
-              "usage_pct": 2.6
+              "usage_pct": 3.5
+            },
+            {
+              "drop_source": null,
+              "enchant_id": null,
+              "gem_id": null,
+              "item_id": 240900,
+              "note": null,
+              "source_hint": null,
+              "usage_pct": 1.8
+            },
+            {
+              "drop_source": null,
+              "enchant_id": null,
+              "gem_id": null,
+              "item_id": 240967,
+              "note": null,
+              "source_hint": null,
+              "usage_pct": 1.5
             }
           ],
           "notes": {},
           "source": "mythicstats",
           "stat_priority": [
             {
-              "rating": 969,
-              "share": 27.6,
-              "stat": "HASTE",
+              "rating": 1114,
+              "share": 32.9,
+              "stat": "CRIT",
               "weight": 1.0
             },
             {
-              "rating": 778,
-              "share": 25.6,
-              "stat": "CRIT",
-              "weight": 0.803
+              "rating": 1022,
+              "share": 28.9,
+              "stat": "HASTE",
+              "weight": 0.917
             },
             {
-              "rating": 565,
-              "share": 23.8,
+              "rating": 788,
+              "share": 28.6,
               "stat": "MASTERY",
-              "weight": 0.583
+              "weight": 0.707
             },
             {
-              "rating": 243,
-              "share": 4.0,
+              "rating": 200,
+              "share": 3.1,
               "stat": "VERSATILITY",
-              "weight": 0.251
+              "weight": 0.18
             }
           ],
           "talent_builds": [
             {
-              "hero_id": 48,
+              "hero_id": 49,
               "hero_specific": true,
-              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZeAzyYGzYmZWWGjZZWmlZMAADAAAAAAaamhZMzwY2aDADMgZw2AAAzMtNzsMDAwmlFMAgZYMAALzAmZGwYB",
-              "label": "Templar #1",
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsNDzyMzMzMzMsMGWGWmxAAMAAAAAAopZmlZGzMjZmt2AwAAzgNAAAAYmZZbplZGL22wAYwMMGAMzAADwYB",
+              "label": "Lightsmith #1",
               "metrics": {
-                "Avg dps": "101K",
-                "Avg key": "+12.0",
-                "Max dps": "115K",
-                "Max key": "+14"
+                "Avg dps": "175K",
+                "Max dps": "249K"
               },
               "source": "mythicstats",
-              "url": "https://mythicstats.com/spec/protection-paladin",
-              "usage_pct": 3.5
+              "url": "https://mythicstats.com/raid/spec/protection-paladin",
+              "usage_pct": 2.3
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsNzDYWmZmZmZmhlxwywyMGAgBAAAAAApZmlZGzMjxsFAMAwMYDAAAAmZW2WaZmxitNMAYMDjBAzMAYmBMWA",
+              "label": "Lightsmith #2",
+              "metrics": {
+                "Avg dps": "176K",
+                "Max dps": "239K"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/raid/spec/protection-paladin",
+              "usage_pct": 2.1
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsNzDYWmZmZGzMsMGWGWGGAgBAAAAAANNzsNzYmhxs1GAGYAzgNAAAAYmZZbplZGL22wAYwMMGAMzAgZGwYB",
+              "label": "Lightsmith #3",
+              "metrics": {
+                "Avg dps": "184K",
+                "Max dps": "228K"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/raid/spec/protection-paladin",
+              "usage_pct": 1.3
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsNDzyMzMzMzMsMGWGWGGAgBAAAAAApZmtZGzMMmt2AwAGYGsBAAAAzMLbLtMzYx2GzAAmhZGAMzAgZGwYB",
+              "label": "Lightsmith #4",
+              "metrics": {
+                "Avg dps": "174K",
+                "Max dps": "227K"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/raid/spec/protection-paladin",
+              "usage_pct": 1.2
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsZeAzyMjZmZmhlxYWGWmxAAAAAAAAApZmlZGzMjxs1GAGwAzgtBAAAAzMLbLtMzYx2GGAMmhxAgZGAMDwYB",
+              "label": "Lightsmith #5",
+              "metrics": {
+                "Avg dps": "193K",
+                "Max dps": "255K"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/raid/spec/protection-paladin",
+              "usage_pct": 1.1
+            },
+            {
+              "hero_id": 49,
+              "hero_specific": true,
+              "import_string": "CIEAAAAAAAAAAAAAAAAAAAAAAsNDzyMzMzMzMsMGWGWmxAAMAAAAAAINzsMzYmZMzs1GAGAYGsBAAAAzMLbLtMzYx2GzAYwMMGAMzAADwYB",
+              "label": "Lightsmith #6",
+              "metrics": {
+                "Avg dps": "158K",
+                "Max dps": "185K"
+              },
+              "source": "mythicstats",
+              "url": "https://mythicstats.com/raid/spec/protection-paladin",
+              "usage_pct": 0.9
             }
           ],
-          "url": "https://mythicstats.com/spec/protection-paladin"
+          "url": "https://mythicstats.com/raid/spec/protection-paladin"
         },
         "wowhead": {
           "consumables": [
@@ -3313,7 +2362,7 @@
             }
           ],
           "enchants": [],
-          "fetched_at": "2026-08-21",
+          "fetched_at": "2026-12-11",
           "gear": {},
           "gems": [],
           "notes": {},
