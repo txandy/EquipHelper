@@ -18,9 +18,9 @@ ns.Manifest = {
 		"WARLOCK",
 		"WARRIOR",
 	},
-	generated = "2026-08-21",
-	generatedEpoch = 1787270400,
-	guideCount = 58,
+	generated = "2027-01-01",
+	generatedEpoch = 1798761600,
+	guideCount = 96,
 	sources = {
 		{
 			key = "mythicstats",
